@@ -1,5 +1,3 @@
- # ICP 1
-
 Name: Zeal Patel
 
 Folder link: [https://github.com/zealpatel1990/KDM_spring_2021_class/tree/main/ICP%201](https://github.com/zealpatel1990/KDM_spring_2021_class/tree/main/ICP%201)
