@@ -2,6 +2,8 @@
 
 Name: Zeal Patel
 
+Folder link: [https://github.com/zealpatel1990/KDM_spring_2021_class/tree/main/ICP%201](https://github.com/zealpatel1990/KDM_spring_2021_class/tree/main/ICP%201)
+
 * Mounting Google Drive
 
 ![](https://raw.githubusercontent.com/zealpatel1990/KDM_spring_2021_class/main/ICP%201/documents/mounting_drive.JPG)
