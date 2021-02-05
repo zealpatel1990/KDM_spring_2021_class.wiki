@@ -35,6 +35,8 @@ First Downloaded all required packages from nltk
 ![Image not found](https://raw.githubusercontent.com/zealpatel1990/KDM_spring_2021_class/main/ICP%203/screenshots/task25.JPG)
 
 ## Video link 
+[https://youtu.be/uswgp9qldPc](https://youtu.be/uswgp9qldPc)
+
 ## Conclusion 
 > ### What you have learned from the ICP:
 Learned about Wordnet and Synsets. Also understood Triplet information extraction which gives us clear information about subject relation and object.
