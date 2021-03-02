@@ -2,8 +2,8 @@
 
 ## ICP 6:
 *  LDA (Latent Dirichlet Allocation)
-*  Hyperparameters in Machine Learning
 *  Coherence Scores
+*  Hyperparameters in Machine Learning
 
 ### Objective : 
 > a. Pick 3 hyperparameters and change their values (you may need to find the allowable values for those hyper parameters).
@@ -73,3 +73,6 @@ This ICP was pretty straightforward to work and understand. Got a good idea of h
 
 ![image](https://raw.githubusercontent.com/zealpatel1990/KDM_spring_2021_class/main/ICP%206/screenshots/d4.JPG)
 
+## Conclusion:
+
+Learned about LDA (Latent Dirichlet Allocation),  Hyperparameters in Machine Learning, and Coherence Scores.
