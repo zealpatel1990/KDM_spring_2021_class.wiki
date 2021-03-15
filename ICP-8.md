@@ -15,6 +15,7 @@ Perform triplet extraction on the Abstracts by using python and have Triplets re
 For this ICP we need to extract three text abstracts from online news articles, blogs, etc. I saved random three articles text in file `input1.txt`, `input2.txt`, and `input3.txt`
 
 Then using a similar program from previous ICP where using spacy we can tokenize and label whether the word is a verb, noun subject, object, etc. From this data and using `textacy` library we can get sub, predicate, obj triplet pairs.
+
 ![image not found](https://raw.githubusercontent.com/zealpatel1990/KDM_spring_2021_class/main/ICP%208/screenshots/create_spo_pair.JPG)
 
 ## Description:
