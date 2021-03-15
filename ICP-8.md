@@ -5,11 +5,9 @@ Perform triplet extraction on the Abstracts by using python and have Triplets re
 
 ### Create the ontologies from the triplet using Protégé tool and:
 
-> List the unique Predicates
+> List the unique Subject-Predicates-Objects triplet
 
-> List the unique Subjects
 
-> List the unique Objects
 
 
 ## Implementation:
