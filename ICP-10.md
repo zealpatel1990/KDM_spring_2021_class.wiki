@@ -187,7 +187,7 @@ In this case, a slight increase in accuracy for increased batch size and vice-ve
 </table>
 
 ## Video link 
-[https://youtu.be/uswgp9qldPc](https://youtu.be/uswgp9qldPc)
+[https://youtu.be/MRy8Ga7qXTU](https://youtu.be/MRy8Ga7qXTU)
 
 ## Conclusion 
 > ### What you have learned from the ICP:
