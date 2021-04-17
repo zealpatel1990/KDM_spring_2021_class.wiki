@@ -1,6 +1,6 @@
 ## Name: Zeal Patel
 
-## ICP 11: Artificial Neural Network -Encoders
+## ICP 11: Artificial Neural Network - AutoEncoders
 
 ### Objective : 
 > Using the source code for CNN and run it on a different data set and report the following:
