@@ -74,6 +74,11 @@ Also, modified CNN model `filter_size` to 5 and `pool_size` to 3 for better resu
 
 ### d. Other observations
 
+Predictions for 10 images from the data set. Two of them were predicted wrong by the CNN model.
+
+![Image not found](https://raw.githubusercontent.com/zealpatel1990/KDM_spring_2021_class/main/ICP%2011/screenshots/my_model_prediction.JPG)
+
+
 Accuracy of CNN model is too low compare to MINST data set because Autoencoders smooth out images so details of images were lost which were needed bu CNN to get better results for model accuracy.
 
 ## Video link 
