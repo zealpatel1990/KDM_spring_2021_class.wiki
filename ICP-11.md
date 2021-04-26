@@ -16,9 +16,9 @@
 
 ### Implementation:
 
-In this ICP I used `yfinance and yahoofinancials` library to download stock data of TSLA (Tesla). Also used other library i.e. sklearn, keras (LSTM, sequential etc).  
+In this ICP I used `yfinance and yahoofinancials` library to download stock data of TSLA (Tesla). Also used other libraries i.e. sklearn, keras (LSTM, sequential etc).  
 
-Download stock data directly in pd dataframe is really easy using yahoo finance library's download function. It takes parameters of start date, end date and stock name. Below is shown how to doanload data and data I used for training.
+Download stock data directly in pd data frame is really easy using the yahoo finance library's download function. It takes parameters of the start date, end date, and stock name. Below is shown how to download data and data I used for training.
 
 ![image not found](https://raw.githubusercontent.com/zealpatel1990/KDM_spring_2021_class/main/ICP%2012/screenshots/raw_training_data.JPG)
 
@@ -28,16 +28,16 @@ Download stock data directly in pd dataframe is really easy using yahoo finance 
 
 ***
 
-After getting raw_input data, preprocess data by removing unwanted columns from raw data. After that normalized data to scale of 0 to 1. and change data set to set of 60 points so it predict next one based on last 60 data points. Final shape of our data was (1199,60,1)
+After getting raw_input data, preprocess data by removing unwanted columns from raw data. After that normalized data to a scale of 0 to 1. and change data set to a set of 60 points so it predicts the next one based on the last 60 data points. The final shape of our data was (1199,60,1)
 
 
-![image not found](https://raw.githubusercontent.com/zealpatel1990/KDM_spring_2021_class/main/ICP%2012/screenshots/preprocessing.png)
+![image not found](https://raw.githubusercontent.com/zealpatel1990/KDM_spring_2021_class/main/ICP%2012/screenshots/preprocessing.JPG)
 
 
 ***
 
 
-Now that we have data ready to train model. I configured LSTM model of 4 layer with 20% dropout after each layer. Then model is complied using `sgd` optimizer and loss with mean squared error. Trainned model for 15 epochs with batch_size of 16.
+Now that we have data ready to train the model. I configured the LSTM model of 4 layers with 20% dropout after each layer. Then the model is complied using `sgd` optimizer and loss with mean squared error. Training model for 15 epochs with batch_size of 16.
 
 
 ![image not found](https://raw.githubusercontent.com/zealpatel1990/KDM_spring_2021_class/main/ICP%2012/screenshots/model_configuration_and_hyperparameters.JPG)
