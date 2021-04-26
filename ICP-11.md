@@ -62,17 +62,17 @@ Below is shown test data shape and its predicting code.
 Finally, Here is final output comapring predicted stock price close and actual stock input. Here we can see prediction don't have sudden peak and lows but real data have. Also prediction data tents to follow to actual data in smooth curve is 1 or 2 day of lag in prediction.
 
 
+![image not found](https://raw.githubusercontent.com/zealpatel1990/KDM_spring_2021_class/main/ICP%2012/screenshots/test_data_output.png)
 
-![image not found](https://raw.githubusercontent.com/zealpatel1990/KDM_spring_2021_class/main/ICP%2012/screenshots/test_data_output.JPG)
 
 ## Video link 
-![image not found](https://youtu.be/CYo5HySk4Vo)
+[https://youtu.be/CYo5HySk4Vo](https://youtu.be/CYo5HySk4Vo)
 
 ## Conclusion 
 > ### What you have learned from the ICP:
-Learned about the behavior of different hyperparameters for the Auto Encoders model. Also learned how they affect model losses and accuracy.
+Learned about the behavior of different hyperparameters for the RNN -LSTM model. Also learned how they affect model losses and accuracy.
 
 > ### What challenge you have faced:
-Easy to understand with already given code. Tried different machines to get faster model training speeds. I used google Colab GPU for faster performances.
+Easy to understand with already given code. Tried different machines to get faster model training speeds.
 
 
