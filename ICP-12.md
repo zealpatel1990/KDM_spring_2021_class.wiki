@@ -1,17 +1,14 @@
 ## Name: Zeal Patel
 
-## ICP 11: Artificial Neural Network - AutoEncoders
+## ICP 12: Recurrent Neural Network - LSTM
 
 ### Objective : 
-> Using the source code for CNN and run it on a different data set and report the following:
 
-> a) accuracy of the model.
+> For this ICP we used a text data to train the model for text generation, however RNN (including LSTM) are well known for time series data.
 
-> b) Describe the Data set.
+> Find a time series data (for example a company’s stock report etc.) and create an RNN (or LSTM) to train on that data and  make predictions (for example predicting the stocks for that company).
 
-> c) Hyperparameters that you have used.
-
-> d) Any other observation that you have made
+> This will be a supervised regression problem, so compare the model prediction with actual values and report on model performance (accuracy and other evaluation parameters). 
 
 
 ### Implementation:
